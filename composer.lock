@@ -81,7 +81,7 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/amphp/byte-stream/2.x-dev/amphp-byte-stream-2.x-dev.zip",
-                "reference": "fd8db31affb68d1f389dde28b3c844499b7912dc",
+                "reference": "f650d04a4734f364b562caa345c608c839e8506b",
                 "shasum": ""
             },
             "require": {
@@ -136,7 +136,7 @@
                 "issues": "https://github.com/amphp/byte-stream/issues",
                 "source": "https://github.com/amphp/byte-stream/tree/2.x"
             },
-            "time": "2026-04-05T17:50:12+00:00"
+            "time": "2026-11-22T22:21:54+00:00"
         },
         {
             "name": "amphp/cache",
@@ -197,7 +197,7 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/amphp/dns/2.x-dev/amphp-dns-2.x-dev.zip",
-                "reference": "ec5948bfafac808f410406e18bc7b52a2d4629b7",
+                "reference": "fa11558d1638b7d5e4b4f5d794747b80cf74f82d",
                 "shasum": ""
             },
             "require": {
@@ -266,7 +266,7 @@
                 "issues": "https://github.com/amphp/dns/issues",
                 "source": "https://github.com/amphp/dns/tree/2.x"
             },
-            "time": "2026-07-26T17:53:54+00:00"
+            "time": "2026-10-31T22:03:09+00:00"
         },
         {
             "name": "amphp/hpack",
@@ -274,7 +274,7 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/amphp/hpack/dev-master/amphp-hpack-dev-master.zip",
-                "reference": "915b57f36d3311454e0867095117b5a5a766bd2e",
+                "reference": "feabe579765bde81578d882b6a95d9f2e31e3a53",
                 "shasum": ""
             },
             "require": {
@@ -328,7 +328,7 @@
                 "issues": "https://github.com/amphp/hpack/issues",
                 "source": "https://github.com/amphp/hpack/tree/master"
             },
-            "time": "2026-06-23T20:32:31+00:00"
+            "time": "2026-11-25T21:40:31+00:00"
         },
         {
             "name": "amphp/http",
@@ -336,7 +336,7 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/amphp/http/2.x-dev/amphp-http-2.x-dev.zip",
-                "reference": "a7e968a8928c9e3b51c956fcec8103b87fd9a446",
+                "reference": "1b0b2d471c25b095056f3ac408865cd5e3ba771f",
                 "shasum": ""
             },
             "require": {
@@ -380,7 +380,7 @@
                 "issues": "https://github.com/amphp/http/issues",
                 "source": "https://github.com/amphp/http/tree/2.x"
             },
-            "time": "2026-05-02T14:50:59+00:00"
+            "time": "2026-10-31T22:08:02+00:00"
         },
         {
             "name": "amphp/http-client",
@@ -388,7 +388,7 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/amphp/http-client/5.x-dev/amphp-http-client-5.x-dev.zip",
-                "reference": "423f023ade2116df7503c5835f687f92ae171e75",
+                "reference": "be5bf6a84e7b02bcf763020358833824f414c3bb",
                 "shasum": ""
             },
             "require": {
@@ -465,7 +465,7 @@
                 "issues": "https://github.com/amphp/http-client/issues",
                 "source": "https://github.com/amphp/http-client/tree/5.x"
             },
-            "time": "2026-06-29T00:40:22+00:00"
+            "time": "2026-11-11T03:22:40+00:00"
         },
         {
             "name": "amphp/parser",
@@ -578,7 +578,7 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/amphp/process/2.x-dev/amphp-process-2.x-dev.zip",
-                "reference": "ed8ba1ecdcd863db7d09216c64ff884ee5ab7314",
+                "reference": "acfd64f68df5fa7f2d674c93d1986b2bf5d02770",
                 "shasum": ""
             },
             "require": {
@@ -626,7 +626,7 @@
                 "issues": "https://github.com/amphp/process/issues",
                 "source": "https://github.com/amphp/process/tree/2.x"
             },
-            "time": "2026-06-25T12:04:44+00:00"
+            "time": "2026-11-07T16:33:32+00:00"
         },
         {
             "name": "amphp/serialization",
@@ -689,7 +689,7 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/amphp/socket/2.x-dev/amphp-socket-2.x-dev.zip",
-                "reference": "b347be5aff6b2cc025208bb4d896607eb470c018",
+                "reference": "58a33261d2230b695c17e9be1c19b1dece1d14fc",
                 "shasum": ""
             },
             "require": {
@@ -753,7 +753,7 @@
                 "issues": "https://github.com/amphp/socket/issues",
                 "source": "https://github.com/amphp/socket/tree/2.x"
             },
-            "time": "2026-08-22T18:13:20+00:00"
+            "time": "2026-11-29T19:06:10+00:00"
         },
         {
             "name": "amphp/sync",
@@ -914,7 +914,7 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/laravel/prompts/dev-main/laravel-prompts-dev-main.zip",
-                "reference": "d649ea63640598001e9183fdbcf4be425274f910",
+                "reference": "0dba4dc172b070e291278f36d805dc124399a9d5",
                 "shasum": ""
             },
             "require": {
@@ -958,7 +958,7 @@
             "support": {
                 "source": "https://github.com/laravel/prompts/tree/main"
             },
-            "time": "2026-10-14T22:28:42+00:00"
+            "time": "2026-12-08T16:32:02+00:00"
         },
         {
             "name": "league/uri",
@@ -966,12 +966,12 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/league/uri/dev-master/league-uri-dev-master.zip",
-                "reference": "fcc872a3d872aa13f935e0cd1887b9abb06da07f",
+                "reference": "0a05bca104f8eed1c07f193b4f1a0b06b20427a3",
                 "shasum": ""
             },
             "require": {
                 "ext-mbstring": "*",
-                "league/uri-interfaces": "^7.9.0",
+                "league/uri-interfaces": "^7.10.1",
                 "php": "^8.1",
                 "psr/http-factory": "^1"
             },
@@ -1045,7 +1045,7 @@
                 "issues": "https://github.com/thephpleague/uri-src/issues",
                 "source": "https://github.com/thephpleague/uri/tree/master"
             },
-            "time": "2026-10-16T15:19:33+00:00"
+            "time": "2026-12-14T07:55:14+00:00"
         },
         {
             "name": "league/uri-components",
@@ -1053,11 +1053,11 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/league/uri-components/dev-master/league-uri-components-dev-master.zip",
-                "reference": "4e37c1663f7d0daebbab6b3d947631b0835b3943",
+                "reference": "0ce3836ae36219e576ad028934be45e77fadd2fa",
                 "shasum": ""
             },
             "require": {
-                "league/uri": "^7.9.0",
+                "league/uri": "^7.10.1",
                 "php": "^8.1"
             },
             "suggest": {
@@ -1065,12 +1065,13 @@
                 "ext-fileinfo": "to create Data URI from file contennts",
                 "ext-gmp": "to improve IPV4 host parsing",
                 "ext-intl": "to handle IDN host with the best performance",
-                "ext-mbstring": "to use the sorting algorithm of URLSearchParams",
+                "ext-mbstring": "to use the sorting algorithm for Query parameter",
                 "jeremykendall/php-domain-parser": "to further parse the URI host and resolve its Public Suffix and Top Level Domain",
                 "league/uri-polyfill": "to backport the PHP URI extension for older versions of PHP",
                 "php-64bit": "to improve IPV4 host parsing",
                 "rowbot/url": "to handle URLs using the WHATWG URL Living Standard specification",
-                "symfony/polyfill-intl-idn": "to handle IDN host via the Symfony polyfill if ext-intl is not present"
+                "symfony/polyfill-intl-idn": "to handle IDN host via the Symfony polyfill if ext-intl is not present",
+                "symfony/polyfill-mbstring": "to handle query sorting if ext-mbstring is not present"
             },
             "type": "library",
             "extra": {
@@ -1117,7 +1118,7 @@
                 "issues": "https://github.com/thephpleague/uri-src/issues",
                 "source": "https://github.com/thephpleague/uri-components/tree/master"
             },
-            "time": "2026-10-16T15:19:33+00:00"
+            "time": "2026-12-06T21:54:51+00:00"
         },
         {
             "name": "league/uri-interfaces",
@@ -1125,7 +1126,7 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/league/uri-interfaces/dev-master/league-uri-interfaces-dev-master.zip",
-                "reference": "eb5f6d24e6a4fe0a8e9c78ded4eb1dfff1404f58",
+                "reference": "832ef06058043a1222b01ebd6a259935a170dd58",
                 "shasum": ""
             },
             "require": {
@@ -1189,7 +1190,7 @@
                 "issues": "https://github.com/thephpleague/uri-src/issues",
                 "source": "https://github.com/thephpleague/uri-interfaces/tree/master"
             },
-            "time": "2026-10-16T15:19:33+00:00"
+            "time": "2026-12-14T07:49:49+00:00"
         },
         {
             "name": "monolog/monolog",
@@ -1197,7 +1198,7 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/monolog/monolog/dev-main/monolog-monolog-dev-main.zip",
-                "reference": "3bed304b1905fed5c30d172872f4d890cbb03c6a",
+                "reference": "daf2f4f652e85687434322173714cb8968c35ef0",
                 "shasum": ""
             },
             "require": {
@@ -1278,7 +1279,7 @@
                 "issues": "https://github.com/Seldaek/monolog/issues",
                 "source": "https://github.com/Seldaek/monolog/tree/main"
             },
-            "time": "2026-10-05T13:02:04+00:00"
+            "time": "2026-12-10T09:22:56+00:00"
         },
         {
             "name": "psr/container",
@@ -1473,7 +1474,7 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/revolt/event-loop/dev-main/revolt-event-loop-dev-main.zip",
-                "reference": "4c80e75703b0922befefb1660070ad342fcb7787",
+                "reference": "93999a4ffca70aaa3890c553001e9f8313a1895c",
                 "shasum": ""
             },
             "require": {
@@ -1531,22 +1532,22 @@
                 "issues": "https://github.com/revoltphp/event-loop/issues",
                 "source": "https://github.com/revoltphp/event-loop/tree/main"
             },
-            "time": "2026-10-18T19:53:23+00:00"
+            "time": "2026-11-14T19:05:53+00:00"
         },
         {
             "name": "symfony/console",
-            "version": "8.2.x-dev",
+            "version": "8.3.x-dev",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/symfony/console/8.2.x-dev/symfony-console-8.2.x-dev.zip",
-                "reference": "ba1fc838957e308f3aa62b5c1b05225925be7285",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/console/8.3.x-dev/symfony-console-8.3.x-dev.zip",
+                "reference": "c0fed8562616e7fa5ec5962898401e40686ac7bf",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4.1",
                 "symfony/deprecation-contracts": "^2.5|^3",
                 "symfony/polyfill-mbstring": "^1.0",
-                "symfony/polyfill-php85": "^1.32",
+                "symfony/polyfill-php85": "^1.33",
                 "symfony/service-contracts": "^2.5|^3",
                 "symfony/string": "^7.4.6|^8.0.6"
             },
@@ -1605,9 +1606,9 @@
                 "terminal"
             ],
             "support": {
-                "source": "https://github.com/symfony/console/tree/8.2"
+                "source": "https://github.com/symfony/console/tree/8.3"
             },
-            "time": "2026-10-22T08:40:47+00:00"
+            "time": "2026-12-14T16:36:57+00:00"
         },
         {
             "name": "symfony/deprecation-contracts",
@@ -1615,7 +1616,7 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/symfony/deprecation-contracts/dev-main/symfony-deprecation-contracts-dev-main.zip",
-                "reference": "feb1edf4e546af3b85c5caebe8359a20db230ca3",
+                "reference": "7e56e1ffaf1cf1e989d55abfc47e122b330139f1",
                 "shasum": ""
             },
             "require": {
@@ -1628,7 +1629,7 @@
                     "name": "symfony/contracts"
                 },
                 "branch-alias": {
-                    "dev-main": "3.8-dev"
+                    "dev-main": "3.9-dev"
                 }
             },
             "autoload": {
@@ -1654,7 +1655,7 @@
             "support": {
                 "source": "https://github.com/symfony/deprecation-contracts/tree/main"
             },
-            "time": "2026-09-16T14:15:10+00:00"
+            "time": "2026-11-27T12:42:33+00:00"
         },
         {
             "name": "symfony/polyfill-ctype",
@@ -1721,7 +1722,7 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/symfony/polyfill-intl-grapheme/1.x-dev/symfony-polyfill-intl-grapheme-1.x-dev.zip",
-                "reference": "5a8f33c87aeecffce24e721b5064fab05f4becf8",
+                "reference": "68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9",
                 "shasum": ""
             },
             "require": {
@@ -1771,7 +1772,7 @@
             "support": {
                 "source": "https://github.com/symfony/polyfill-intl-grapheme/tree/1.x"
             },
-            "time": "2026-10-15T09:18:53+00:00"
+            "time": "2026-12-05T12:29:26+00:00"
         },
         {
             "name": "symfony/polyfill-intl-normalizer",
@@ -1840,7 +1841,7 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/symfony/polyfill-mbstring/1.x-dev/symfony-polyfill-mbstring-1.x-dev.zip",
-                "reference": "4d5d331bf731e0aedbc6b2f5e61135b7b7996a72",
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637",
                 "shasum": ""
             },
             "require": {
@@ -1893,7 +1894,7 @@
             "support": {
                 "source": "https://github.com/symfony/polyfill-mbstring/tree/1.x"
             },
-            "time": "2026-09-24T15:19:04+00:00"
+            "time": "2026-12-05T12:29:41+00:00"
         },
         {
             "name": "symfony/polyfill-php85",
@@ -1901,7 +1902,7 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/symfony/polyfill-php85/1.x-dev/symfony-polyfill-php85-1.x-dev.zip",
-                "reference": "86a42cbcc07adc331481a5ab310a4024bfc227f6",
+                "reference": "94c794cb5ba51784bc259f11e9f128593297d8dc",
                 "shasum": ""
             },
             "require": {
@@ -1949,7 +1950,7 @@
             "support": {
                 "source": "https://github.com/symfony/polyfill-php85/tree/1.x"
             },
-            "time": "2026-09-25T15:46:47+00:00"
+            "time": "2026-10-30T15:20:09+00:00"
         },
         {
             "name": "symfony/service-contracts",
@@ -1957,7 +1958,7 @@
             "dist": {
                 "type": "zip",
                 "url": "https://mirrors.tencent.com/repository/composer/symfony/service-contracts/dev-main/symfony-service-contracts-dev-main.zip",
-                "reference": "052852a96fd5e5ebdb617dba22031e41a3300fb5",
+                "reference": "85109fcb00d30a12551a77cc4a0e04ed3f41bc7c",
                 "shasum": ""
             },
             "require": {
@@ -1975,7 +1976,7 @@
                     "name": "symfony/contracts"
                 },
                 "branch-alias": {
-                    "dev-main": "3.8-dev"
+                    "dev-main": "3.9-dev"
                 }
             },
             "autoload": {
@@ -2012,15 +2013,15 @@
             "support": {
                 "source": "https://github.com/symfony/service-contracts/tree/main"
             },
-            "time": "2026-10-20T17:38:25+00:00"
+            "time": "2026-11-27T12:42:33+00:00"
         },
         {
             "name": "symfony/string",
-            "version": "8.2.x-dev",
+            "version": "8.3.x-dev",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/symfony/string/8.2.x-dev/symfony-string-8.2.x-dev.zip",
-                "reference": "a74878c93938a79d0ae59ceee9f5718fafc451bf",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/string/8.3.x-dev/symfony-string-8.3.x-dev.zip",
+                "reference": "7e050c76a0d462f2158a18e76f97bdf21e7701b8",
                 "shasum": ""
             },
             "require": {
@@ -2076,17 +2077,17 @@
                 "utf8"
             ],
             "support": {
-                "source": "https://github.com/symfony/string/tree/8.2"
+                "source": "https://github.com/symfony/string/tree/8.3"
             },
-            "time": "2026-10-18T15:00:41+00:00"
+            "time": "2026-12-10T08:45:26+00:00"
         },
         {
             "name": "symfony/yaml",
-            "version": "8.2.x-dev",
+            "version": "8.3.x-dev",
             "dist": {
                 "type": "zip",
-                "url": "https://mirrors.tencent.com/repository/composer/symfony/yaml/8.2.x-dev/symfony-yaml-8.2.x-dev.zip",
-                "reference": "2f1c985b5c2d34e4632774a96439a71dffdf0d15",
+                "url": "https://mirrors.tencent.com/repository/composer/symfony/yaml/8.3.x-dev/symfony-yaml-8.3.x-dev.zip",
+                "reference": "7c717a8e1449960cc5a95c67901bdfa13761a37f",
                 "shasum": ""
             },
             "require": {
@@ -2094,11 +2095,11 @@
                 "symfony/polyfill-ctype": "^1.8"
             },
             "conflict": {
-                "symfony/console": "<7.4"
+                "symfony/console": "<8.2"
             },
             "require-dev": {
                 "opis/json-schema": "^2.6",
-                "symfony/console": "^7.4|^8.0",
+                "symfony/console": "^8.2",
                 "yaml/yaml-test-suite": "*"
             },
             "bin": [
@@ -2129,9 +2130,9 @@
             "description": "Loads and dumps YAML files",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/yaml/tree/8.2"
+                "source": "https://github.com/symfony/yaml/tree/8.3"
             },
-            "time": "2026-10-21T10:16:46+00:00"
+            "time": "2026-12-14T11:34:55+00:00"
         }
     ],
     "packages-dev": [],
@@ -2149,5 +2150,5 @@
         "ext-sqlite3": "*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
